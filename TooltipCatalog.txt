@@ -1,0 +1,153 @@
+zh|简体中文
+用基音与选定的泛音合成音色。|两道略微失谐的锯齿波形成厚实音色。|脉冲波与正弦波混合，产生空灵的中频。|弯曲正弦波的相位以增加泛音。|相位调制产生钟声般的边带。|强调基音，形成圆润的低音。|将两种音调相乘，产生金属般的和频与差频。|叠加选定的泛音，形成类似人声的音色。|强烈的相位弯曲带有脉冲般的棱角。
+关闭有音高的起音层。|短促的泛音模拟拨弦。|集中敲击后，明亮的泛音迅速衰减。|共鸣在起音时逐渐增强。|起音柔和，带有簧片般的音色。|明亮且略有失谐的共鸣以不同速度衰减。|起音缓慢升起，然后消退。|短促的重音后接较轻的第二次冲击。|两个共鸣的强度随时间相互作用。
+不使用随机调制。|在随机目标之间平滑滑动。|以当前值为中心小幅随机移动。|保持一个随机值，再快速滑向下一个。|加入短促而不规则的起伏，中间留有间隔。|为每个音符选取一个固定的随机偏移。
+分别调节起音、衰减、持续电平和释音。|即使按住琴键，声音也会在起音后下降。|按设定曲线逐渐增强，松键后衰减。
+削弱截止频率以上的频率，共振突出截止边缘。|保留中心频率附近的频带，共振使频带变窄。|削弱截止频率以下的频率，共振突出截止边缘。
+柔和地压圆峰值，逐渐增加泛音。|把峰值向内折回，产生明亮的金属边缘。|直接削平峰值，产生粗粝而压缩的音色。
+回声在左右声道交替。|每个声道在原侧重复。|在原声后紧跟一次短回声。
+Afterglow 原版混响，低音乐器使用短尾音，其他音色使用长尾音。|短而弥散的房间混响，带预延迟和仅衰减均衡。|较密集的混响尾音，带预延迟和仅衰减均衡。|缓慢漂移的长立体声尾音，带预延迟和仅衰减均衡。
+保留立体声并调节当前音部的输出。|将当前音部合为单声道后送到公共输出。
+
+hi|हिन्दी
+मूल स्वर और चुने हुए आंशिक स्वरों से ध्वनि बनाता है।|दो थोड़ी बेसुरी सॉ तरंगें घना स्वर बनाती हैं।|पल्स में साइन तरंग मिलाकर बीच की आवृत्तियों को खोखला बनाता है।|साइन तरंग की फ़ेज़ मोड़कर हार्मोनिक्स जोड़ता है।|फ़ेज़ मॉड्यूलेशन घंटी जैसे साइडबैंड बनाता है।|मूल स्वर पर ज़ोर देकर गोल और गहरी ध्वनि देता है।|दो स्वरों को गुणा कर धात्विक योग और अंतर आवृत्तियाँ बनाता है।|चुने हार्मोनिक्स को जोड़कर आवाज़ जैसा रंग देता है।|ज़ोरदार फ़ेज़ मोड़ और पल्स जैसी धार।
+पिच वाली शुरुआती परत बंद करता है।|आंशिक स्वरों की छोटी झलक तार छेड़ने जैसी लगती है।|तेज़ चोट के बाद चमकीले आंशिक स्वर जल्दी मिटते हैं।|नोट शुरू होते ही अनुनाद धीरे बढ़ता है।|अटैक नरम, रीड जैसे स्वर के साथ उभरता है।|थोड़े बेसुरे चमकीले अनुनाद अलग गति से मिटते हैं।|पिच वाला अटैक धीरे बढ़ता और फिर मिटता है।|छोटे ज़ोर के बाद दूसरी हल्की चोट आती है।|बदलती तीव्रता में दो अनुनाद एक-दूसरे पर असर डालते हैं।
+यादृच्छिक गति नहीं।|अनुमान से परे मानों के बीच धीरे सरकता है।|मौजूदा मान के पास छोटे यादृच्छिक कदम लेता है।|एक यादृच्छिक मान रोककर अगले पर जल्दी सरकता है।|बीच में विराम के साथ अनियमित छोटे उभार जोड़ता है।|हर नोट के लिए अलग स्थिर ऑफ़सेट चुनता है।
+अटैक, क्षय, टिकाव स्तर और रिलीज़ अलग-अलग समायोजित करें।|कुंजी दबाए रखने पर भी अटैक के बाद स्वर गिरता है।|चुनी वक्र पर बढ़ता है और कुंजी छोड़ने पर गिरता है।
+कटऑफ़ से ऊँची आवृत्तियाँ नरम करता है, अनुनाद किनारा उभारता है।|केंद्र के आसपास का बैंड रखता है, अनुनाद उसे सँकरा करता है।|कटऑफ़ से नीचे की आवृत्तियाँ घटाता है, अनुनाद किनारा उभारता है।
+चोटियों को गोल करके धीरे-धीरे हार्मोनिक्स जोड़ता है।|चोटियों को मोड़कर चमकीली धात्विक धार देता है।|चोटियाँ सीधे काटकर खुरदरी संकुचित ध्वनि देता है।
+गूँज बाएँ और दाएँ बारी-बारी आती है।|हर चैनल की गूँज उसी तरफ़ रहती है।|मूल स्वर के ठीक बाद छोटी गूँज।
+मूल Afterglow रीवर्ब, बास के लिए छोटी और बाक़ी के लिए लंबी।|छोटी फैली कमरे की गूँज, प्री-डिले और केवल कट EQ के साथ।|घनी गूँज, प्री-डिले और केवल कट EQ के साथ।|लंबी चलायमान स्टीरियो गूँज, प्री-डिले और केवल कट EQ के साथ।
+स्टीरियो बनाए रखकर इस MIDI भाग का आउटपुट तय करता है।|चुने हुए MIDI भाग को साझा आउटपुट से पहले केंद्र में लाता है।
+
+es|Español
+Construye el sonido con una fundamental y parciales elegidos.|Dos ondas de sierra ligeramente desafinadas crean un núcleo denso.|Mezcla pulso y seno para dar cuerpo y unos medios huecos.|Deforma la fase de una senoide para añadir armónicos.|La modulación de fase produce bandas laterales de campana.|Una fuente redonda y grave con una fundamental marcada.|Multiplica dos tonos y genera frecuencias metálicas de suma y diferencia.|Apila armónicos elegidos para dar un color vocal.|Una fase muy deformada con un borde de pulso.
+Desactiva la capa tonal del ataque.|Un impulso de parciales sugiere una cuerda pulsada.|Los parciales brillantes caen rápido tras un golpe concentrado.|Una resonancia crece al empezar la nota.|El ataque emerge suave, con un borde de lengüeta.|Resonancias brillantes y ligeramente desafinadas decaen a ritmos distintos.|El ataque tonal crece despacio antes de apagarse.|Un golpe breve y otro más suave forman el ataque.|Dos resonancias interactúan con una intensidad cambiante.
+Sin movimiento aleatorio.|Se desliza entre valores aleatorios.|Da pequeños pasos aleatorios alrededor del valor actual.|Mantiene un valor aleatorio y se desliza pronto al siguiente.|Añade breves oleadas irregulares con pausas.|Elige un desplazamiento fijo distinto para cada nota.
+Ajusta por separado ataque, caída, nivel sostenido y liberación.|Ataca y cae aunque se mantenga la tecla.|Sube con una curva ajustable y cae al soltar.
+Atenúa por encima del corte. La resonancia realza ese borde.|Conserva una banda alrededor del centro. La resonancia la estrecha.|Atenúa por debajo del corte. La resonancia realza ese borde.
+Redondea picos y añade armónicos gradualmente.|Pliega picos y añade un borde brillante y metálico.|Recorta picos con brusquedad para un sonido crudo y comprimido.
+Alterna los ecos entre izquierda y derecha.|Repite cada canal en su mismo lado.|Eco corto y cercano a la fuente.
+Reverberación original de Afterglow, corta en bajos y larga en otras fuentes.|Sala corta y difusa con pre-delay y EQ de solo recorte.|Cola más densa con pre-delay y EQ de solo recorte.|Cola estéreo larga y cambiante con pre-delay y EQ de solo recorte.
+Conserva el estéreo y regula la salida de esta parte MIDI.|Centra esta parte MIDI antes de la salida común.
+
+ar|العربية الفصحى
+يبني الصوت من تردد أساسي وتوافقيات مختارة.|موجتا سن منشار مختلفتان قليلاً في الضبط تعطيان صوتاً كثيفاً.|يمزج نبضة بموجة جيبية لصوت ممتلئ ووسط أجوف.|يثني طور الموجة الجيبية لإضافة توافقيات.|يولد تعديل الطور نطاقات جانبية تشبه الجرس.|مصدر منخفض ومستدير بتردد أساسي واضح.|يضرب نغمتين فيولد ترددات مجموع وفرق معدنية.|يرص توافقيات مختارة للحصول على طابع صوتي بشري.|موجة مشوهة الطور بحدة نبضية.
+يعطل طبقة بداية النغمة ذات الطبقة الصوتية.|ومضة توافقيات قصيرة توحي بوتر منقور.|تخفت التوافقيات اللامعة سريعاً بعد طرقة مركزة.|يزداد الرنين عند بداية النغمة.|تنبثق البداية بنعومة تشبه صوت القصبة.|تخفت رنات لامعة مختلفة الضبط بسرعات متفاوتة.|ترتفع بداية النغمة ببطء قبل أن تخفت.|نبضة قصيرة وأخرى أخف تشكلان البداية.|يتفاعل رنانان عبر شدة متغيرة.
+دون حركة عشوائية.|ينزلق بين قيم عشوائية بسلاسة.|يتحرك بخطوات عشوائية صغيرة حول القيمة الحالية.|يثبت عند قيمة عشوائية ثم ينزلق سريعاً إلى التالية.|يضيف ارتفاعات قصيرة غير منتظمة تتخللها فجوات.|يختار إزاحة ثابتة مختلفة لكل نغمة.
+اضبط البداية والاضمحلال ومستوى الاستمرار والتحرير بصورة مستقلة.|يصعد الصوت ويخفت ولو ظلت المفتاح مضغوطة.|يصعد بمنحنى قابل للضبط ويخفت بعد ترك المفتاح.
+يخفف الترددات فوق حد القطع. يبرز الرنين حافة القطع.|يبقي نطاقاً حول التردد المركزي. يضيقه الرنين.|يخفف الترددات تحت حد القطع. يبرز الرنين حافة القطع.
+يدور القمم ويضيف التوافقيات تدريجياً.|يطوي القمم فينتج حافة معدنية لامعة.|يقطع القمم بحدة لصوت خشن ومضغوط.
+تتناوب التكرارات بين اليسار واليمين.|يكرر كل قناة على جانبها الأصلي.|صدى قصير قريب من الصوت الأصلي.
+صدى Afterglow الأصلي، قصير للباس وطويل للمصادر الأخرى.|صدى غرفة قصير ومنتشر مع تأخير مسبق ومعادل للخفض فقط.|ذيل صدى أكثر كثافة مع تأخير مسبق ومعادل للخفض فقط.|ذيل استريو طويل متحرك مع تأخير مسبق ومعادل للخفض فقط.
+يحافظ على الاستريو ويضبط مستوى خرج جزء MIDI الحالي.|يضع جزء MIDI الحالي في الوسط قبل الخرج المشترك.
+
+fr|Français
+Construit le son à partir d'une fondamentale et de partiels choisis.|Deux dents de scie légèrement désaccordées forment un son dense.|Mélange une impulsion et une sinusoïde pour donner du corps et des médiums creux.|Déforme la phase d'une sinusoïde pour ajouter des harmoniques.|La modulation de phase crée des bandes latérales au timbre de cloche.|Source grave et ronde avec une fondamentale marquée.|Multiplie deux sons pour obtenir des fréquences métalliques de somme et de différence.|Empile des harmoniques pour obtenir un timbre vocal.|Déforme fortement la phase, avec un bord proche d'une impulsion.
+Désactive la couche tonale de l'attaque.|Une brève poussée de partiels évoque une corde pincée.|Des partiels brillants décroissent vite après une frappe nette.|Une résonance monte en début de note.|L'attaque apparaît doucement, avec un grain d'anche.|Des résonances brillantes et légèrement désaccordées décroissent à des vitesses différentes.|La couche tonale monte lentement avant de s'éteindre.|Un accent bref suivi d'une seconde impulsion plus douce.|Deux résonances interagissent à une intensité variable.
+Aucun mouvement aléatoire.|Glisse entre des valeurs aléatoires.|Avance par petits pas aléatoires autour de la valeur courante.|Tient une valeur aléatoire, puis glisse rapidement vers la suivante.|Ajoute de brefs gonflements irréguliers espacés par des creux.|Choisit un décalage fixe différent pour chaque note.
+Règle séparément l'attaque, la décroissance, le maintien et le relâchement.|Monte puis retombe même si la touche reste enfoncée.|Monte selon une courbe réglable et redescend au relâchement.
+Atténue les fréquences au-dessus de la coupure. La résonance souligne son bord.|Garde une bande autour de la fréquence centrale. La résonance la resserre.|Atténue les fréquences sous la coupure. La résonance souligne son bord.
+Arrondit les crêtes et ajoute progressivement des harmoniques.|Replie les crêtes pour produire un grain brillant et métallique.|Coupe franchement les crêtes pour un son brut et comprimé.
+Alterne les répétitions à gauche et à droite.|Répète chaque canal sur son côté d'origine.|Écho court et proche du son direct.
+Réverb originale d'Afterglow, courte pour les basses, longue pour les autres sources.|Pièce courte et diffuse, avec pré-delay et EQ soustractif.|Queue plus dense, avec pré-delay et EQ soustractif.|Longue queue stéréo mouvante, avec pré-delay et EQ soustractif.
+Préserve la stéréo et règle le niveau de la partie MIDI.|Recentre la partie MIDI avant la sortie commune.
+
+bn|বাংলা
+মূল স্বর ও বাছাই করা আংশিক স্বর দিয়ে শব্দ তৈরি করে।|সামান্য ভিন্ন সুরের দুটি করাত তরঙ্গে ঘন স্বর তৈরি হয়।|পালস ও সাইন তরঙ্গ মিশিয়ে ভরাট কিন্তু ফাঁপা মধ্যস্বর দেয়।|সাইন তরঙ্গের ফেজ বাঁকিয়ে হারমনিক যোগ করে।|ফেজ মডুলেশন ঘণ্টার মতো পার্শ্ব কম্পাঙ্ক তৈরি করে।|গোল ও গভীর স্বর, যার মূল কম্পাঙ্ক প্রবল।|দুটি স্বর গুণ করে ধাতব যোগ ও বিয়োগ কম্পাঙ্ক তৈরি করে।|বাছাই করা হারমনিক সাজিয়ে কণ্ঠের মতো রং দেয়।|প্রবলভাবে বাঁকানো ফেজের সঙ্গে পালসের মতো ধার।
+সুরেলা আক্রমণের স্তর বন্ধ করে।|আংশিক স্বরের ক্ষণিক ঝলক তার টানার মতো শোনায়।|স্পষ্ট আঘাতের পর উজ্জ্বল আংশিক স্বর দ্রুত ম্লান হয়।|নোটের শুরুতে অনুরণন ধীরে বাড়ে।|আক্রমণ নরমভাবে ওঠে, রিডের মতো সুর নিয়ে।|সামান্য ভিন্ন সুরের উজ্জ্বল অনুরণন ভিন্ন গতিতে ক্ষয় হয়।|সুরেলা আক্রমণ ধীরে উঠে মিলিয়ে যায়।|ছোট জোরালো আঘাতের পরে আরেকটি নরম আঘাত আসে।|বদলানো তীব্রতায় দুটি অনুরণন পরস্পরকে প্রভাবিত করে।
+কোনো এলোমেলো গতি নেই।|এলোমেলো মানের মাঝে মসৃণভাবে বদলায়।|বর্তমান মানের চারপাশে ছোট ছোট এলোমেলো ধাপ নেয়।|একটি মান ধরে রেখে দ্রুত পরেরটিতে যায়।|ফাঁক রেখে ছোট অনিয়মিত ওঠানামা যোগ করে।|প্রতিটি নোটের জন্য আলাদা স্থির বিচ্যুতি বেছে নেয়।
+আক্রমণ, ক্ষয়, ধরে রাখার স্তর ও মুক্তি আলাদাভাবে সেট করুন।|কী ধরে রাখলেও আক্রমণের পর স্বর নেমে যায়।|নির্ধারিত বক্ররেখায় ওঠে এবং কী ছাড়লে নামে।
+কাটঅফের ওপরের কম্পাঙ্ক কমায়। অনুরণন সীমানা তুলে ধরে।|কেন্দ্রের চারপাশের ব্যান্ড রাখে। অনুরণন ব্যান্ড সরু করে।|কাটঅফের নিচের কম্পাঙ্ক কমায়। অনুরণন সীমানা তুলে ধরে।
+শীর্ষ গোল করে ধীরে ধীরে হারমনিক যোগ করে।|শীর্ষ ভাঁজ করে উজ্জ্বল ধাতব ধার দেয়।|শীর্ষ হঠাৎ কেটে খসখসে সংকুচিত স্বর দেয়।
+প্রতিধ্বনি বাম ও ডানে পালা করে আসে।|প্রতিটি চ্যানেল একই পাশে পুনরাবৃত্ত হয়।|মূল স্বরের ঠিক পরে ছোট প্রতিধ্বনি।
+Afterglow-এর মূল রিভার্ব, বেসে ছোট ও অন্য স্বরে লম্বা।|ছোট বিস্তৃত ঘরের রিভার্ব, প্রি-ডিলে ও শুধু কাট ইকিউসহ।|ঘন রিভার্বের লেজ, প্রি-ডিলে ও শুধু কাট ইকিউসহ।|দীর্ঘ চলমান স্টেরিও লেজ, প্রি-ডিলে ও শুধু কাট ইকিউসহ।
+স্টেরিও রেখে এই MIDI অংশের আউটপুট নিয়ন্ত্রণ করে।|সাধারণ আউটপুটের আগে নির্বাচিত MIDI অংশকে কেন্দ্রে আনে।
+
+pt|Português
+Constrói o som com uma fundamental e parciais escolhidos.|Duas ondas dente de serra levemente desafinadas criam um som denso.|Mistura pulso e senoide para dar corpo e deixar os médios ocos.|Dobra a fase de uma senoide para acrescentar harmônicos.|A modulação de fase cria bandas laterais de sino.|Fonte arredondada e grave com fundamental forte.|Multiplica dois tons para criar frequências metálicas de soma e diferença.|Empilha harmônicos selecionados para dar cor vocal.|Fase bem deformada, com uma borda de pulso.
+Desativa a camada tonal do ataque.|Uma rajada curta de parciais lembra uma corda dedilhada.|Parciais brilhantes somem depressa após um golpe preciso.|Uma ressonância cresce no início da nota.|O ataque cresce suavemente, com borda de palheta.|Ressonâncias brilhantes e levemente desafinadas caem a ritmos diferentes.|O ataque tonal sobe devagar antes de desaparecer.|Um acento curto e outro mais suave moldam o ataque.|Duas ressonâncias interagem com intensidade variável.
+Sem movimento aleatório.|Desliza entre valores aleatórios.|Dá pequenos passos aleatórios em torno do valor atual.|Mantém um valor aleatório e desliza depressa até o próximo.|Adiciona breves ondas irregulares com pausas.|Escolhe um deslocamento fixo diferente para cada nota.
+Ajusta ataque, decaimento, sustentação e liberação separadamente.|Ataca e decai mesmo com a tecla pressionada.|Sobe numa curva ajustável e cai ao soltar.
+Atenua acima do corte. A ressonância realça essa borda.|Mantém uma banda em torno do centro. A ressonância a estreita.|Atenua abaixo do corte. A ressonância realça essa borda.
+Arredonda os picos e acrescenta harmônicos gradualmente.|Dobra os picos para dar uma borda brilhante e metálica.|Corta os picos de forma brusca para um som cru e comprimido.
+Alterna repetições entre esquerda e direita.|Repete cada canal no próprio lado.|Eco curto e próximo da fonte.
+Reverb original do Afterglow, curto para baixos e longo para outras fontes.|Sala curta e difusa, com pré-delay e EQ apenas de corte.|Cauda mais densa, com pré-delay e EQ apenas de corte.|Cauda estéreo longa e ondulante, com pré-delay e EQ apenas de corte.
+Mantém o estéreo e ajusta a saída desta parte MIDI.|Centraliza esta parte MIDI antes da saída comum.
+
+id|Bahasa Indonesia
+Membentuk suara dari nada dasar dan parsial terpilih.|Dua gelombang gigi gergaji yang sedikit berbeda nada membentuk suara padat.|Mencampur pulsa dan sinus untuk suara berisi dengan mid yang berongga.|Membengkokkan fase sinus untuk menambah harmonik.|Modulasi fase menciptakan pita samping seperti bunyi lonceng.|Sumber rendah dan bulat dengan nada dasar kuat.|Mengalikan dua nada untuk menghasilkan frekuensi jumlah dan selisih metalik.|Menumpuk harmonik pilihan untuk warna seperti vokal.|Gelombang dengan fase sangat bengkok dan tepi pulsa.
+Menonaktifkan lapisan serangan bernada.|Semburan parsial singkat terdengar seperti petikan senar.|Parsial cerah cepat mereda setelah pukulan terpusat.|Resonansi tumbuh saat nada dimulai.|Serangan muncul lembut dengan warna seperti buluh.|Resonansi cerah yang sedikit berbeda nada mereda dengan laju berbeda.|Serangan bernada naik perlahan sebelum memudar.|Aksen singkat dan impuls kedua yang lebih lunak membentuk serangan.|Dua resonansi berinteraksi dengan intensitas yang berubah.
+Tanpa gerak acak.|Meluncur halus di antara nilai acak.|Bergerak dengan langkah acak kecil di sekitar nilai saat ini.|Menahan nilai acak lalu meluncur cepat ke nilai berikutnya.|Menambah gelombang tak beraturan yang pendek dengan jeda.|Memilih simpangan tetap yang berbeda untuk setiap nada.
+Attack, decay, level tahan, dan release diatur terpisah.|Suara naik lalu turun meskipun tuts tetap ditahan.|Naik mengikuti kurva yang dapat diatur dan turun setelah tuts dilepas.
+Meredam frekuensi di atas cutoff. Resonansi menegaskan batasnya.|Mempertahankan pita di sekitar frekuensi tengah. Resonansi mempersempit pita.|Meredam frekuensi di bawah cutoff. Resonansi menegaskan batasnya.
+Membulatkan puncak dan menambahkan harmonik secara bertahap.|Melipat puncak untuk menghasilkan tepi cerah dan metalik.|Memotong puncak dengan tajam untuk suara kasar dan terkompresi.
+Ulangan bergantian antara kiri dan kanan.|Setiap kanal diulang pada sisi asalnya.|Gema singkat dekat dengan suara sumber.
+Reverb asli Afterglow, pendek untuk bas dan panjang untuk sumber lain.|Reverb ruangan pendek dan menyebar, dengan pra-tunda dan EQ potong saja.|Ekor reverb lebih padat, dengan pra-tunda dan EQ potong saja.|Ekor stereo panjang yang bergerak, dengan pra-tunda dan EQ potong saja.
+Mempertahankan stereo dan mengatur keluaran bagian MIDI ini.|Memusatkan bagian MIDI ini sebelum keluaran bersama.
+
+ur|اردو
+بنیادی سُر اور منتخب جزوی سُروں سے آواز بناتا ہے۔|معمولی مختلف ٹیوننگ والی دو سا ٹوتھ لہریں گھنی آواز دیتی ہیں۔|نبض اور سائن لہر ملا کر بھراؤ اور کھوکھلی درمیانی آواز بناتا ہے۔|سائن لہر کا فیز موڑ کر ہارمونکس بڑھاتا ہے۔|فیز ماڈیولیشن گھنٹی جیسے سائیڈ بینڈ بناتی ہے۔|گول اور گہری آواز جس کا بنیادی سُر نمایاں ہے۔|دو سُر ضرب کر کے دھاتی جمع اور فرق کی فریکوئنسی بناتا ہے۔|منتخب ہارمونکس ملا کر انسانی آواز جیسا رنگ بناتا ہے۔|انتہائی مڑا ہوا فیز اور نبض جیسی دھار۔
+سُریلے اٹیک کی تہ بند کرتا ہے۔|جزوی سُروں کی مختصر جھلک تار چھیڑنے جیسی ہے۔|واضح ضرب کے بعد چمک دار جزوی سُر جلد مدھم ہوتے ہیں۔|نوٹ کے آغاز پر گونج بڑھتی ہے۔|اٹیک نرمی سے ابھرتا ہے، سرکنڈے جیسے رنگ کے ساتھ۔|قدرے مختلف ٹیوننگ والی چمک دار گونج مختلف رفتار سے بجھتی ہے۔|سُریلا اٹیک مٹنے سے پہلے آہستہ ابھرتا ہے۔|مختصر ضرب اور ایک نرم دوسری ضرب اٹیک بناتی ہیں۔|بدلتی شدت کے ساتھ دو گونجیں ایک دوسرے پر اثر ڈالتی ہیں۔
+کوئی بے ترتیب حرکت نہیں۔|بے ترتیب قدروں کے درمیان نرمی سے چلتا ہے۔|موجودہ قدر کے گرد چھوٹے بے ترتیب قدم لیتا ہے۔|ایک قدر روک کر جلد اگلی قدر تک پہنچتا ہے۔|وقفوں کے ساتھ مختصر بے قاعدہ ابھار شامل کرتا ہے۔|ہر نوٹ کے لیے الگ مستقل جھکاؤ چنتا ہے۔
+اٹیک، زوال، قائم سطح اور ریلیز الگ الگ ترتیب دیں۔|کلید دبائے رکھنے پر بھی اٹیک کے بعد آواز کم ہوتی ہے۔|منتخب منحنی پر بڑھتا اور کلید چھوڑنے پر گھٹتا ہے۔
+کٹ آف سے اوپر کی فریکوئنسی کم کرتا ہے۔ گونج اس کنارے کو نمایاں کرتی ہے۔|مرکزی فریکوئنسی کے گرد بینڈ رکھتا ہے۔ گونج اسے تنگ کرتی ہے۔|کٹ آف سے نیچے کی فریکوئنسی کم کرتا ہے۔ گونج کنارے کو نمایاں کرتی ہے۔
+چوٹیوں کو گول کر کے آہستہ آہستہ ہارمونکس بڑھاتا ہے۔|چوٹیاں موڑ کر روشن دھاتی دھار پیدا کرتا ہے۔|چوٹیاں تیزی سے کاٹ کر کھردری دبی آواز دیتا ہے۔
+بازگشت باری باری بائیں اور دائیں آتی ہے۔|ہر چینل کی بازگشت اسی سمت رہتی ہے۔|اصل آواز کے قریب مختصر بازگشت۔
+اصل Afterglow ریورب، باس کے لیے مختصر اور باقی آوازوں کے لیے طویل۔|مختصر پھیلا ہوا کمرے کا ریورب، پری ڈیلے اور صرف کٹ EQ کے ساتھ۔|زیادہ گھنی بازگشت، پری ڈیلے اور صرف کٹ EQ کے ساتھ۔|طویل متحرک سٹیریو بازگشت، پری ڈیلے اور صرف کٹ EQ کے ساتھ۔
+سٹیریو برقرار رکھ کر اس MIDI حصے کا آؤٹ پٹ طے کرتا ہے۔|مشترکہ آؤٹ پٹ سے پہلے منتخب MIDI حصے کو مرکز میں لاتا ہے۔
+
+ru|Русский
+Строит звук из основного тона и выбранных обертонов.|Две слегка расстроенные пилы создают плотное звучание.|Смешивает импульс и синус, получая объёмный звук с полой серединой.|Искажает фазу синусоиды и добавляет гармоники.|Фазовая модуляция создаёт колокольные боковые полосы.|Округлый низкий звук с сильным основным тоном.|Перемножает два тона, создавая металлические суммарные и разностные частоты.|Накладывает выбранные гармоники для вокального оттенка.|Сильное искажение фазы с импульсным призвуком.
+Отключает тональный слой атаки.|Короткий всплеск обертонов напоминает щипок струны.|Яркие обертоны быстро затухают после резкого удара.|Резонанс нарастает в начале ноты.|Мягкая атака с язычковым оттенком.|Яркие слегка расстроенные резонансы затухают с разной скоростью.|Тон атаки медленно нарастает, затем затихает.|Короткий акцент и второй более мягкий импульс формируют атаку.|Два резонанса взаимодействуют с меняющейся интенсивностью.
+Без случайного движения.|Плавно переходит между случайными значениями.|Делает небольшие случайные шаги вокруг текущего значения.|Удерживает случайное значение и быстро переходит к следующему.|Добавляет короткие нерегулярные всплески с паузами.|Выбирает отдельное постоянное смещение для каждой ноты.
+Отдельно настраивает атаку, спад, уровень удержания и затухание.|Звук спадает после атаки даже при нажатой клавише.|Нарастает по выбранной кривой и спадает при отпускании клавиши.
+Ослабляет частоты выше среза. Резонанс подчёркивает границу.|Пропускает полосу вокруг центра. Резонанс её сужает.|Ослабляет частоты ниже среза. Резонанс подчёркивает границу.
+Скругляет пики и постепенно добавляет гармоники.|Загибает пики, создавая яркий металлический оттенок.|Резко срезает пики для грубого сжатого звучания.
+Чередует повторы слева и справа.|Повторяет каждый канал на его исходной стороне.|Короткое эхо рядом с исходным звуком.
+Исходная реверберация Afterglow, короткая для басов и длинная для остальных звуков.|Короткая рассеянная комната с предзадержкой и эквалайзером только на ослабление.|Плотный хвост с предзадержкой и эквалайзером только на ослабление.|Длинный подвижный стереохвост с предзадержкой и эквалайзером только на ослабление.
+Сохраняет стерео и задаёт выходной уровень этой MIDI-партии.|Центрирует выбранную MIDI-партию перед общим выходом.
+
+de|Deutsch
+Formt den Klang aus Grundton und ausgewählten Teiltönen.|Zwei leicht verstimmte Sägezähne erzeugen einen dichten Klang.|Mischt Puls und Sinus für Fülle und hohle Mitten.|Verformt die Phase eines Sinus und fügt Obertöne hinzu.|Phasenmodulation erzeugt glockenartige Seitenbänder.|Runde tiefe Quelle mit kräftigem Grundton.|Multipliziert zwei Töne und erzeugt metallische Summen- und Differenzfrequenzen.|Schichtet ausgewählte Obertöne für einen vokalen Klang.|Starke Phasenverformung mit einer pulsartigen Kante.
+Schaltet die tonale Attack-Schicht aus.|Ein kurzer Obertonimpuls erinnert an eine gezupfte Saite.|Helle Teiltöne klingen nach einem gezielten Anschlag rasch ab.|Ein Resonanzton wächst am Notenanfang.|Der Anschlag setzt weich mit rohrblattartiger Färbung ein.|Helle, leicht verstimmte Resonanzen klingen unterschiedlich schnell ab.|Der tonale Anschlag schwillt langsam an und klingt aus.|Ein kurzer Akzent und ein weicherer zweiter Impuls formen den Anschlag.|Zwei Resonanzen beeinflussen sich mit wechselnder Intensität.
+Keine Zufallsbewegung.|Gleitet zwischen zufälligen Zielwerten.|Bewegt sich in kleinen Zufallsschritten um den aktuellen Wert.|Hält einen Zufallswert und gleitet schnell zum nächsten.|Erzeugt kurze unregelmäßige Wellen mit Pausen.|Wählt pro Note einen anderen festen Versatz.
+Attack, Abfall, Haltepegel und Ausklang sind getrennt regelbar.|Der Ton fällt auch bei gehaltener Taste nach dem Anschlag ab.|Steigt mit einstellbarer Kurve und fällt beim Loslassen ab.
+Dämpft Frequenzen oberhalb der Grenzfrequenz. Resonanz betont die Kante.|Lässt ein Band um die Mitte durch. Resonanz verengt es.|Dämpft Frequenzen unterhalb der Grenzfrequenz. Resonanz betont die Kante.
+Rundet Spitzen und fügt allmählich Obertöne hinzu.|Faltet Spitzen zurück und erzeugt einen hellen metallischen Klang.|Schneidet Spitzen hart ab und klingt roh und komprimiert.
+Wechselt bei Echos zwischen links und rechts.|Wiederholt jeden Kanal auf seiner ursprünglichen Seite.|Kurzes Echo dicht am Originalsignal.
+Originalhall von Afterglow, kurz für Bässe und lang für andere Quellen.|Kurzer diffuser Raumhall mit Vorverzögerung und rein absenkendem EQ.|Dichterer Nachhall mit Vorverzögerung und rein absenkendem EQ.|Langer bewegter Stereonachhall mit Vorverzögerung und rein absenkendem EQ.
+Erhält Stereo und regelt den Ausgang dieses MIDI-Parts.|Zentriert den MIDI-Part vor dem gemeinsamen Ausgang.
+
+ja|日本語
+基音と選んだ部分音を重ねて音を作ります。|わずかに音程をずらした2つのノコギリ波で厚みを出します。|パルス波とサイン波を混ぜ、厚みと空洞感のある中域を作ります。|サイン波の位相を曲げて倍音を増やします。|位相変調でベルのような側波帯を作ります。|基音が強く、丸みのある低い音源です。|2つの音を乗算し、金属的な和と差の周波数を作ります。|倍音を重ねて声のような音色を作ります。|位相を大きく曲げ、パルスのような輪郭を加えます。
+音程のあるアタック層をオフにします。|短い部分音の響きで弦を弾いた感触を作ります。|打撃の直後に明るい部分音が速く減衰します。|音の立ち上がりに共鳴が次第に強くなります。|リードのような柔らかい輪郭で立ち上がります。|少し音程の異なる明るい共鳴が別々の速さで減衰します。|アタックの音程成分がゆっくり現れてから消えます。|短いアクセントと続く弱い衝撃で立ち上がりを作ります。|強さが変化する2つの共鳴が互いに影響します。
+ランダム変化を使いません。|ランダムな値の間をなめらかに移動します。|現在値の周りを小さなランダムな歩幅で動きます。|ランダムな値を保ち、次の値へ素早く移動します。|間隔を空けて短い不規則なうねりを加えます。|ノートごとに異なる固定のずれを選びます。
+アタック、ディケイ、サステイン、リリースを個別に調整します。|鍵盤を押し続けても、アタック後に音が減衰します。|設定した曲線で立ち上がり、鍵盤を放すと減衰します。
+カットオフより高い帯域を弱め、レゾナンスで境界を強調します。|中心周波数付近だけを通し、レゾナンスで帯域を狭くします。|カットオフより低い帯域を弱め、レゾナンスで境界を強調します。
+ピークを丸め、倍音を徐々に加えます。|ピークを折り返し、明るく金属的な輪郭を作ります。|ピークを鋭く切り、荒く圧縮された響きにします。
+反復音が左右に交互に聞こえます。|それぞれ元のチャンネル側で反復します。|直接音のすぐ後に短いエコーを加えます。
+Afterglow本来のリバーブ。ベースは短く、他の音源は長く響きます。|短く拡散した部屋の響き。プリディレイとカット専用EQ付き。|密度の高い余韻。プリディレイとカット専用EQ付き。|ゆらぎのある長いステレオ余韻。プリディレイとカット専用EQ付き。
+ステレオを保ち、このMIDIパートの出力を調整します。|共通出力の前に、このMIDIパートを中央へまとめます。
+
+pcm|Naija Pidgin
+E build sound from di main note and some harmonics wey you choose.|Two saw waves wey no tune exactly alike make di sound full.|E mix pulse and sine so di middle get body but still dey hollow.|E bend di phase of sine wave to add harmonics.|Phase modulation make side tones wey sound like bell.|Low, round sound wey get strong main note.|E multiply two tones to make metal-like sum and difference frequencies.|E stack some harmonics so di colour go resemble voice.|Di phase bend well well, with edge wey be like pulse.
+E off di layer wey give di attack pitched sound.|Small burst of pitched tones be like when you pluck string.|Di bright tones fade quick after one clear strike.|Di resonance grow as di note start.|Di attack rise soft, with edge wey resemble reed.|Bright resonances wey tune small different fade at different speed.|Di pitched attack rise slowly before e fade.|One short hit and one softer hit shape di attack.|Two resonances dey affect each other as their strength dey change.
+No random movement.|E slide smoothly between random targets.|E make small random steps around di value wey dey now.|E hold one random value, then slide quick go di next one.|E add short irregular swells with quiet gaps.|E choose one fixed offset for each note, and e fit differ.
+Set attack, decay, sustain level and release one by one.|Di note attack and fade even if you still hold di key.|E rise with curve wey you fit set, then fade when you release key.
+E reduce frequencies above cutoff. Resonance make dat edge stand out.|E keep one band around di centre. Resonance make di band narrow.|E reduce frequencies below cutoff. Resonance make dat edge stand out.
+E round di peaks and add harmonics small small.|E fold di peaks back to make bright metallic edge.|E cut di peaks sharp for rough compressed sound.
+Echo dey move left, then right.|Each side dey repeat for di same side.|Short echo wey follow di original sound close.
+Di original Afterglow reverb, short for bass and long for other sounds.|Short room reverb wey spread, with pre-delay and EQ wey only cut.|Thick reverb tail with pre-delay and EQ wey only cut.|Long stereo tail wey dey move, with pre-delay and EQ wey only cut.
+E keep stereo and set output level for dis MIDI part.|E carry dis MIDI part go centre before di common output.
+
+arz|العربية المصرية
+بيعمل الصوت من النغمة الأساسية وتوافقيات مختارة.|موجتين سن منشار مختلفين شوية في التون بيدّوا صوت تقيل.|بيخلط نبضة وموجة جيبية عشان الصوت يملى والوسط يبقى مجوف.|بيثني طور الموجة الجيبية عشان يزود التوافقيات.|تعديل الطور بيعمل ترددات جانبية زي صوت الجرس.|صوت واطي ومدور وفيه نغمة أساسية قوية.|بيضرب نغمتين في بعض فيطلع ترددات فرق وجمع بطابع معدني.|بيرص توافقيات مختارة عشان اللون يبقى شبه الصوت البشري.|طور متني جامد ومعاه حافة زي النبضة.
+بيقفل طبقة الهجوم اللي ليها نغمة.|دفعة قصيرة من التوافقيات شبه نقر وتر.|التوافقيات اللامعة بتختفي بسرعة بعد خبطة واضحة.|الرنين بيعلى مع بداية النغمة.|الهجوم بيظهر بالراحة بطابع شبه صوت القصبة.|رنات لامعة ومختلفة شوية في التون بتختفي بسرعات مختلفة.|الهجوم المنغم بيعلى بالراحة قبل ما يختفي.|خبطة قصيرة وبعدها خبطة أهدى بيعطوا شكل الهجوم.|رنينين بيتفاعلوا مع بعض حسب الشدة المتغيرة.
+مفيش حركة عشوائية.|بيتنقل بين قيم عشوائية بنعومة.|بيمشي بخطوات عشوائية صغيرة حوالين القيمة الحالية.|بيثبت عند قيمة عشوائية وبعدين يروح للتالية بسرعة.|بيضيف طلعات قصيرة غير منتظمة بينها فواصل هادية.|بيختار إزاحة ثابتة مختلفة لكل نغمة.
+البداية والهبوط ومستوى الثبات والنهاية بيتظبطوا كل واحد لوحده.|بيطلع وينزل حتى لو لسه دايس على المفتاح.|بيعلى بمنحنى تقدر تظبطه وبينزل بعد ما تسيب المفتاح.
+بيخفف الترددات فوق القطع. الرنين بيبرز الحد ده.|بيسيب نطاق حوالين التردد المركزي. الرنين بيضيّق النطاق.|بيخفف الترددات تحت القطع. الرنين بيبرز الحد ده.
+بيدوّر القمم وبيضيف توافقيات واحدة واحدة.|بيطوي القمم عشان يطلع حافة لامعة ومعدنية.|بيقص القمم مرة واحدة عشان صوت خشن ومضغوط.
+الصدى بيتنقل بين الشمال واليمين.|كل قناة بتتكرر في نفس الناحية.|صدى قصير وقريب من الصوت الأصلي.
+ريفيرب Afterglow الأصلي، قصير مع الباس وطويل مع باقي الأصوات.|ريفيرب أوضة قصير ومنتشر مع تأخير مبدئي وإيكولايزر بيقلل الترددات بس.|ذيل أتقل مع تأخير مبدئي وإيكولايزر بيقلل الترددات بس.|ذيل ستيريو طويل ومتحرك مع تأخير مبدئي وإيكولايزر بيقلل الترددات بس.
+بيحافظ على الستيريو وبيظبط مستوى خروج جزء MIDI ده.|بيحط جزء MIDI المختار في النص قبل الخروج المشترك.

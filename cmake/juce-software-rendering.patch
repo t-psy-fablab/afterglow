@@ -1,0 +1,36 @@
+diff --git a/modules/juce_graphics/native/juce_Direct2DImage_windows.cpp b/modules/juce_graphics/native/juce_Direct2DImage_windows.cpp
+index de45cbe..3cfeba7 100644
+--- a/modules/juce_graphics/native/juce_Direct2DImage_windows.cpp
++++ b/modules/juce_graphics/native/juce_Direct2DImage_windows.cpp
+@@ -1018,6 +1018,9 @@ auto Direct2DPixelData::getNativeExtensions() -> NativeExtensions
+ //==============================================================================
+ ImagePixelData::Ptr NativeImageType::create (Image::PixelFormat format, int width, int height, bool clearImage) const
+ {
++#if defined (AFTERGLOW_SOFTWARE_RENDERER)
++    return SoftwareImageType{}.create (format, width, height, clearImage);
++#else
+     SharedResourcePointer<DirectX> directX;
+ 
+     if (directX->adapters.getFactory() == nullptr)
+@@ -1031,6 +1034,7 @@ ImagePixelData::Ptr NativeImageType::create (Image::PixelFormat format, int widt
+     }
+ 
+     return new Direct2DPixelData (format, width, height, clearImage);
++#endif
+ }
+ 
+ //==============================================================================
+diff --git a/modules/juce_gui_basics/native/juce_Windowing_windows.cpp b/modules/juce_gui_basics/native/juce_Windowing_windows.cpp
+index c58a20e..eff2752 100644
+--- a/modules/juce_gui_basics/native/juce_Windowing_windows.cpp
++++ b/modules/juce_gui_basics/native/juce_Windowing_windows.cpp
+@@ -5640,6 +5640,9 @@ inline constexpr auto& contextDescriptors = contextDescriptorList<GDIRenderConte
+ 
+ void HWNDComponentPeer::setCurrentRenderingEngine (int e)
+ {
++#if defined (AFTERGLOW_SOFTWARE_RENDERER)
++    e = 0; // GDI software renderer for the isolated Afterglow diagnostic.
++#endif
+     if (isPositiveAndBelow (e, std::size (contextDescriptors)) && (renderContext == nullptr || getCurrentRenderingEngine() != e))
+     {
+         // Reset the old context before creating the new context, because some context resources

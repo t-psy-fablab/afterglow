@@ -1,0 +1,81 @@
+About|关于|परिचय|Acerca de|حول|À propos|সম্পর্কে|Sobre|Tentang|تعارف|О программе|Info|情報|About am|عن البرنامج
+Demo|试听|डेमो|Demo|تجربة|Démo|ডেমো|Demo|Demo|ڈیمو|Демо|Demo|試聴|Demo|تجربة
+Stop|停止|रोकें|Parar|إيقاف|Arrêter|থামান|Parar|Hentikan|روکیں|Стоп|Stopp|停止|Stop am|وقّف
+Reload|重载|फिर लोड|Recargar|إعادة تحميل|Recharger|আবার লোড|Recarregar|Muat ulang|دوبارہ لوڈ|Заново|Neu laden|再読込|Load again|حمّل تاني
+MIDI Channel|MIDI 通道|MIDI चैनल|Canal MIDI|قناة MIDI|Canal MIDI|MIDI চ্যানেল|Canal MIDI|Kanal MIDI|MIDI چینل|Канал MIDI|MIDI-Kanal|MIDIチャンネル|MIDI channel|قناة MIDI
+Preset category|预设类别|प्रीसेट श्रेणी|Categoría de preset|فئة الإعداد|Catégorie du son|প্রিসেট বিভাগ|Categoria do preset|Kategori preset|پری سیٹ کی قسم|Категория пресета|Preset-Kategorie|プリセット分類|Preset category|فئة الصوت
+Sound|音色|ध्वनि|Sonido|الصوت|Son|সাউন্ড|Som|Suara|آواز|Звук|Klang|音色|Sound|الصوت
+Select sound|选择音色|ध्वनि चुनें|Elegir sonido|اختر صوتًا|Choisir un son|সাউন্ড বাছুন|Escolher som|Pilih suara|آواز چنیں|Выбрать звук|Klang wählen|音色を選択|Pick sound|اختار صوت
+Tooltip language|提示语言|टूलटिप की भाषा|Idioma de ayuda|لغة التلميحات|Langue de l’interface|টুলটিপের ভাষা|Idioma da interface|Bahasa antarmuka|انٹرفیس کی زبان|Язык интерфейса|Oberflächensprache|表示言語|Language for screen|لغة الواجهة
+Demo phrase|试听乐句|डेमो धुन|Frase de demo|جملة التجربة|Phrase de démo|ডেমো সুর|Frase de demo|Frasa demo|ڈیمو دھن|Фраза демо|Demo-Phrase|試聴フレーズ|Demo pattern|جملة التجربة
+Arpeggio|琶音|आर्पेजियो|Arpegio|أربيج|Arpège|আর্পেজিও|Arpejo|Arpeggio|آرپیجیو|Арпеджио|Arpeggio|アルペジオ|Arpeggio|أربيج
+Chords|和弦|कॉर्ड|Acordes|تآلفات|Accords|কর্ড|Acordes|Akord|کوردز|Аккорды|Akkorde|コード|Chords|كوردات
+Pulse|节奏|ताल|Pulso|نبض|Pulsation|তাল|Pulso|Denyut|تال|Пульс|Puls|パルス|Beat|نبض
+Melody|旋律|धुन|Melodía|لحن|Mélodie|সুর|Melodia|Melodi|دھن|Мелодия|Melodie|メロディー|Tune|لحن
+Amount|强度|मात्रा|Cantidad|المقدار|Intensité|মাত্রা|Intensidade|Intensitas|مقدار|Глубина|Intensität|強さ|Amount|الشدة
+Attack|起音|अटैक|Ataque|الهجوم|Attaque|অ্যাটাক|Ataque|Serangan|اٹیک|Атака|Attack|アタック|Attack|الهجوم
+Decay|衰减|क्षय|Caída|الاضمحلال|Déclin|ক্ষয়|Decaimento|Peluruhan|ڈیکی|Спад|Decay|ディケイ|Decay|الاضمحلال
+Sustain|持续|सस्टेन|Sostenido|الاستدامة|Maintien|সাসটেইন|Sustentação|Tahan|سسٹین|Сустейн|Sustain|サステイン|Sustain|الاستمرار
+Release|释音|रिलीज़|Relajación|التحرير|Relâchement|রিলিজ|Liberação|Pelepasan|ریلیز|Затухание|Release|リリース|Release|التحرير
+Hold|保持|होल्ड|Mantener|إمساك|Maintien fixe|ধরে রাখা|Espera|Tahan|ہولڈ|Удержание|Halten|ホールド|Hold|التثبيت
+Curve|曲线|वक्र|Curva|المنحنى|Courbe|বক্ররেখা|Curva|Kurva|منحنی|Кривая|Kurve|カーブ|Curve|المنحنى
+Peak|峰值|शिखर|Pico|ذروة|Crête|শীর্ষ|Pico|Puncak|چوٹی|Пик|Spitze|ピーク|Peak|القمة
+Rise|上升|उभार|Subida|صعود|Montée|উত্থান|Subida|Kenaikan|ابھار|Нарастание|Anstieg|立ち上がり|Rise|الصعود
+Fall|下降|गिरावट|Bajada|هبوط|Descente|পতন|Descida|Penurunan|گراوٹ|Падение|Abfall|立ち下がり|Fall|النزول
+Key Off|松键|कुंजी छोड़ें|Soltar tecla|تحرير المفتاح|Relâche de touche|কি ছাড়া|Soltar tecla|Lepas tuts|کلید چھوڑیں|Отпуск клавиши|Taste los|離鍵|Key release|سيب المفتاح
+Cutoff|截止频率|कटऑफ़|Corte|القطع|Coupure|কাটঅফ|Corte|Cutoff|کٹ آف|Срез|Grenzfrequenz|カットオフ|Cutoff|القطع
+Centre|中心|केंद्र|Centro|المركز|Centre|কেন্দ্র|Centro|Tengah|مرکز|Центр|Mitte|中心|Centre|المركز
+Resonance|共振|अनुनाद|Resonancia|الرنين|Résonance|রেজোন্যান্স|Ressonância|Resonansi|گونج|Резонанс|Resonanz|レゾナンス|Resonance|الرنين
+Drive|驱动量|ड्राइव|Ganancia|التشبيع|Saturation|ড্রাইভ|Saturação|Penguatan|ڈرائیو|Драйв|Drive|ドライブ|Drive|التشبّع
+Mix|混合|मिश्रण|Mezcla|المزج|Mélange|মিশ্রণ|Mistura|Campuran|مکس|Смешение|Mischung|ミックス|Mix|المزج
+Time|时间|समय|Tiempo|الوقت|Temps|সময়|Tempo|Waktu|وقت|Время|Zeit|時間|Time|الوقت
+Feedback|反馈|फ़ीडबैक|Realimentación|التغذية الراجعة|Rétroaction|ফিডব্যাক|Realimentação|Umpan balik|فیڈبیک|Обратная связь|Feedback|フィードバック|Feedback|الفيدباك
+Level|电平|स्तर|Nivel|المستوى|Niveau|লেভেল|Nível|Level|سطح|Уровень|Pegel|レベル|Level|المستوى
+Pre|预延迟|पूर्व-विलंब|Pre-retardo|تأخير مسبق|Pré-délai|প্রি-ডিলে|Pré-atraso|Pra-tunda|پری ڈیلے|Предзадержка|Vorverzögerung|プリディレイ|Pre-delay|تأخير أولي
+HP|高通|हाई-पास|Paso alto|تمرير عالٍ|Passe-haut|হাই-পাস|Passa-altas|Lolos tinggi|ہائی پاس|ФВЧ|Hochpass|ハイパス|High-pass|تمرير عالي
+LP|低通|लो-पास|Paso bajo|تمرير منخفض|Passe-bas|লো-পাস|Passa-baixas|Lolos rendah|لو پاس|ФНЧ|Tiefpass|ローパス|Low-pass|تمرير واطي
+Mid Hz|中频 Hz|मिड Hz|Medios Hz|وسط Hz|Médium Hz|মিড Hz|Médios Hz|Tengah Hz|مڈ Hz|СЧ, Гц|Mitten Hz|中域 Hz|Mid Hz|وسط Hz
+Cut|衰减|कटौती|Atenuación|خفض|Atténuation|কাট|Atenuação|Potong|کٹ|Ослабление|Absenkung|減衰|Cut|خفض
+Width|宽度|चौड़ाई|Anchura|العرض|Largeur|প্রস্থ|Largura|Lebar|چوڑائی|Ширина|Breite|広がり|Width|العرض
+Sync|同步|सिंक|Sinc.|مزامنة|Synchro|সিঙ্ক|Sinc.|Sinkron|سنک|Синхр.|Sync|同期|Sync|مزامنة
+Division|音符时值|विभाजन|División|التقسيم|Division|বিভাগ|Divisão|Pembagian|تقسیم|Деление|Teilung|音符分割|Division|التقسيم
+Off|关闭|बंद|Inactivo|إيقاف|Inactif|বন্ধ|Inativo|Mati|بند|Выкл.|Aus|オフ|Off|مقفول
+On|开启|चालू|Activado|تشغيل|Actif|চালু|Ligado|Aktif|چالو|Вкл.|Ein|オン|On|شغّال
+Bypass|旁路|बाइपास|Omitir|تجاوز|Bypass|বাইপাস|Ignorar|Bypass|بائی پاس|Обход|Bypass|バイパス|Bypass|تجاوز
+Previous|上一个|पिछला|Anterior|السابق|Précédent|আগের|Anterior|Sebelumnya|پچھلا|Предыдущий|Zurück|前へ|Previous|السابق
+Next|下一个|अगला|Siguiente|التالي|Suivant|পরের|Próximo|Berikutnya|اگلا|Следующий|Weiter|次へ|Next|التالي
+All colors|所有颜色|सभी रंग|Todos los colores|كل الألوان|Toutes les couleurs|সব রং|Todas as cores|Semua warna|تمام رنگ|Все цвета|Alle Farben|すべての色|All colors|كل الألوان
+Mint|薄荷绿|मिंट|Menta|نعناعي|Menthe|মিন্ট|Menta|Mint|پودینہ|Мятный|Minze|ミント|Mint|نعناعي
+Blue|蓝色|नीला|Azul|أزرق|Bleu|নীল|Azul|Biru|نیلا|Синий|Blau|青|Blue|أزرق
+Red|红色|लाल|Rojo|أحمر|Rouge|লাল|Vermelho|Merah|سرخ|Красный|Rot|赤|Red|أحمر
+Lilac|淡紫色|बैंगनी|Lila|ليلكي|Lilas|হালকা বেগুনি|Lilás|Lila|ہلکا جامنی|Сиреневый|Flieder|ライラック|Lilac|موف فاتح
+Rose|玫瑰色|गुलाबी|Rosa|وردي|Rose|গোলাপি|Rosa|Merah muda|گلابی|Розовый|Rosa|ローズ|Rose|وردي
+Amber|琥珀色|अंबर|Ámbar|كهرماني|Ambre|অ্যাম্বার|Âmbar|Ambar|عنبر|Янтарный|Bernstein|琥珀|Amber|عنبري
+Yellow|黄色|पीला|Amarillo|أصفر|Jaune|হলুদ|Amarelo|Kuning|پیلا|Жёлтый|Gelb|黄|Yellow|أصفر
+Remove Favorite|取消收藏|पसंदीदा हटाएँ|Quitar favorito|إزالة المفضلة|Retirer des favoris|পছন্দ থেকে সরান|Remover favorito|Hapus favorit|پسندیدہ سے ہٹائیں|Убрать из избранного|Favorit entfernen|お気に入りを解除|Comot favorite|شيل من المفضلة
+New Sound|新建音色|नई ध्वनि|Nuevo sonido|صوت جديد|Nouveau son|নতুন সাউন্ড|Novo som|Suara baru|نئی آواز|Новый звук|Neuer Klang|新規音色|New sound|صوت جديد
+Save As...|另存为…|इस रूप में सहेजें…|Guardar como…|حفظ باسم…|Enregistrer sous…|নতুন নামে সেভ…|Salvar como…|Simpan sebagai…|نام سے محفوظ کریں…|Сохранить как…|Speichern unter…|名前を付けて保存…|Save as…|احفظ باسم…
+Update Saved Sound|更新已保存音色|सहेजी ध्वनि अपडेट करें|Actualizar sonido guardado|تحديث الصوت المحفوظ|Mettre à jour le son|সেভ করা সাউন্ড আপডেট|Atualizar som salvo|Perbarui suara tersimpan|محفوظ آواز اپ ڈیٹ کریں|Обновить звук|Klang aktualisieren|保存済み音色を更新|Update saved sound|حدّث الصوت المحفوظ
+Rename...|重命名…|नाम बदलें…|Renombrar…|إعادة تسمية…|Renommer…|নাম বদলান…|Renomear…|Ganti nama…|نام بدلیں…|Переименовать…|Umbenennen…|名前を変更…|Change name…|غيّر الاسم…
+Delete...|删除…|हटाएँ…|Eliminar…|حذف…|Supprimer…|মুছুন…|Excluir…|Hapus…|حذف کریں…|Удалить…|Löschen…|削除…|Delete…|امسح…
+Favorite Color|收藏颜色|पसंदीदा रंग|Color de favorito|لون المفضلة|Couleur du favori|পছন্দের রং|Cor do favorito|Warna favorit|پسندیدہ کا رنگ|Цвет избранного|Favoritenfarbe|お気に入りの色|Favorite color|لون المفضلة
+Filter Favorites|筛选收藏|पसंदीदा छाँटें|Filtrar favoritos|تصفية المفضلة|Filtrer les favoris|পছন্দ ফিল্টার|Filtrar favoritos|Saring favorit|پسندیدہ چھانٹیں|Фильтр избранного|Favoriten filtern|お気に入りを絞り込む|Filter favorites|فلتر المفضلة
+Edit Color Labels|编辑颜色标签|रंग लेबल बदलें|Editar nombres de color|تحرير أسماء الألوان|Modifier les noms des couleurs|রঙের লেবেল বদলান|Editar nomes das cores|Ubah label warna|رنگوں کے نام بدلیں|Названия цветов|Farbnamen bearbeiten|色のラベルを編集|Edit color names|غيّر أسامي الألوان
+Manage Sounds|管理音色|ध्वनियाँ प्रबंधित करें|Gestionar sonidos|إدارة الأصوات|Gérer les sons|সাউন্ড পরিচালনা|Gerenciar sons|Kelola suara|آوازیں منظم کریں|Управление звуками|Klänge verwalten|音色を管理|Manage sounds|إدارة الأصوات
+Name|名称|नाम|Nombre|الاسم|Nom|নাম|Nome|Nama|نام|Имя|Name|名前|Name|الاسم
+Save|保存|सहेजें|Guardar|حفظ|Enregistrer|সেভ|Salvar|Simpan|محفوظ کریں|Сохранить|Speichern|保存|Save|احفظ
+Cancel|取消|रद्द करें|Cancelar|إلغاء|Annuler|বাতিল|Cancelar|Batal|منسوخ کریں|Отмена|Abbrechen|キャンセル|Cancel|إلغاء
+Delete|删除|हटाएँ|Eliminar|حذف|Supprimer|মুছুন|Excluir|Hapus|حذف کریں|Удалить|Löschen|削除|Delete|امسح
+Close|关闭|बंद करें|Cerrar|إغلاق|Fermer|বন্ধ করুন|Fechar|Tutup|بند کریں|Закрыть|Schließen|閉じる|Close|اقفل
+Sound in project|项目中的音色|प्रोजेक्ट की ध्वनि|Sonido en el proyecto|صوت في المشروع|Son du projet|প্রজেক্টের সাউন্ড|Som do projeto|Suara dalam proyek|پروجیکٹ کی آواز|Звук проекта|Klang im Projekt|プロジェクト内の音色|Sound for project|صوت المشروع
+Color Label|颜色标签|रंग लेबल|Nombre del color|اسم اللون|Nom de la couleur|রঙের লেবেল|Nome da cor|Label warna|رنگ کا نام|Название цвета|Farbname|色のラベル|Color name|اسم اللون
+Could not save your preset library.|无法保存预设库。|प्रीसेट लाइब्रेरी सहेजी नहीं जा सकी।|No se pudo guardar la biblioteca de presets.|تعذر حفظ مكتبة الإعدادات.|Impossible d’enregistrer la bibliothèque de sons.|প্রিসেট লাইব্রেরি সেভ করা যায়নি।|Não foi possível salvar a biblioteca de presets.|Pustaka preset gagal disimpan.|پری سیٹ لائبریری محفوظ نہیں ہو سکی۔|Не удалось сохранить библиотеку пресетов.|Preset-Bibliothek konnte nicht gespeichert werden.|プリセットライブラリを保存できませんでした。|We no fit save your preset library.|ما قدرناش نحفظ مكتبة الأصوات.
+Remove from your library?|从音色库中移除？|लाइब्रेरी से हटाएँ?|¿Quitar de tu biblioteca?|إزالة من مكتبتك؟|Retirer de ta bibliothèque ?|লাইব্রেরি থেকে সরাবেন?|Remover da biblioteca?|Hapus dari pustaka?|لائبریری سے ہٹائیں؟|Удалить из библиотеки?|Aus deiner Bibliothek entfernen?|ライブラリから削除しますか？|Comot am from your library?|تشيله من المكتبة؟
+Project direction and sound design|项目指导与声音设计|परियोजना निर्देशन और ध्वनि डिज़ाइन|Dirección y diseño sonoro|إدارة المشروع وتصميم الصوت|Direction du projet et design sonore|প্রকল্প পরিচালনা ও সাউন্ড ডিজাইন|Direção e design sonoro|Arahan proyek dan desain suara|پروجیکٹ کی سمت اور ساؤنڈ ڈیزائن|Руководство и саунд-дизайн|Projektleitung und Sounddesign|プロジェクト監修と音作り|Project direction and sound design|إدارة المشروع وتصميم الصوت
+DSP and development assistance|DSP 与开发协助|DSP और विकास सहायता|Asistencia en DSP y desarrollo|مساعدة في DSP والتطوير|Assistance DSP et développement|DSP ও ডেভেলপমেন্টে সহায়তা|Assistência em DSP e desenvolvimento|Bantuan DSP dan pengembangan|DSP اور ڈیولپمنٹ میں مدد|Помощь с DSP и разработкой|Unterstützung bei DSP und Entwicklung|DSPと開発の支援|Help for DSP and development|مساعدة في DSP والتطوير
+Rack artwork|机架插图|रैक चित्रांकन|Ilustraciones del rack|رسومات الحامل|Illustrations du rack|র‍্যাকের চিত্র|Ilustrações do rack|Ilustrasi rak|ریک کی تصاویر|Оформление рэка|Rack-Grafiken|ラックのイラスト|Rack artwork|رسومات الراك
+Reverb inspiration|混响灵感|रीवर्ब की प्रेरणा|Inspiración de la reverb|مصدر إلهام الصدى|Inspiration des réverbes|রিভার্বের অনুপ্রেরণা|Inspiração do reverb|Inspirasi reverb|ریورب کا ذریعۂ تحریک|Вдохновение для реверберации|Inspiration für den Hall|リバーブの着想|Reverb inspiration|إلهام الريفيرب
+or commercial licence|或商业许可|या व्यावसायिक लाइसेंस|o licencia comercial|أو ترخيص تجاري|ou licence commerciale|অথবা বাণিজ্যিক লাইসেন্স|ou licença comercial|atau lisensi komersial|یا تجارتی لائسنس|или коммерческая лицензия|oder kommerzielle Lizenz|または商用ライセンス|or commercial licence|أو ترخيص تجاري
+Audio Output|音频输出|ऑडियो आउट|Salida de audio|مخرج الصوت|Sortie audio|অডিও আউট|Saída de áudio|Keluaran audio|آڈیو آؤٹ|Аудиовыход|Audioausgang|音声出力|Audio output|مخرج الصوت
+Main|主输出|मुख्य|Principal|رئيسي|Principale|প্রধান|Principal|Utama|مرکزی|Главный|Hauptausgang|メイン|Main|رئيسي
+Inactive outputs use the first active output.|未启用的输出转到第一个启用的输出。|निष्क्रिय आउटपुट पहले सक्रिय आउटपुट पर जाते हैं।|Las salidas inactivas usan la primera salida activa.|تستخدم المخارج غير النشطة أول مخرج نشط.|Une sortie inactive bascule vers la première sortie active.|নিষ্ক্রিয় আউট প্রথম সক্রিয় আউট ব্যবহার করে।|Saídas inativas usam a primeira saída ativa.|Keluaran nonaktif memakai keluaran aktif pertama.|غیر فعال آؤٹ پہلے فعال آؤٹ کو استعمال کرتے ہیں۔|Неактивные выходы используют первый активный выход.|Inaktive Ausgänge nutzen den ersten aktiven Ausgang.|無効な出力は最初の有効な出力に送られます。|If output no dey active, e go use first active output.|المخرج المقفول بيتحوّل لأول مخرج شغّال.
